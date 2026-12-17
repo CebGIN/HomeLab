@@ -130,7 +130,7 @@ Restaurar también ajustes de escritorio/editor:
 Restaurar desde `/var/tmp/restauracion/home/user/Documentos/`:
 
 - `~/.secret/` (diario y contextos personales)
-- `Obsidian Vault/` y `Projects/HomeLab/` (o clonar el repo privado `git@github.com:CebGIN/HomeLab.git`)
+- `Obsidian Vault/` y `Projects/HomeLab/` (o clonar el repositorio `git@github.com:CebGIN/HomeLab.git`)
 - `Estudios/`, `URU/`, `LUZ/`, `TLOZ/`, `Papeles/`, `Boni/`, `Tablas.txt`
 - `Code/`, `Projects/`, `Godot/`, `Exploración/`, `Regalo/`
 - `Backups/PhoneSaver/`, `Arduino/` (los sketches están en `~/Arduino/`), `clase-redes/`, `pt/`, `tests/`
