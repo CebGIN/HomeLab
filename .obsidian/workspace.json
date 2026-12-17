@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "baf98503f7468af7",
+    "type": "split",
+    "children": [
+      {
+        "id": "8373fb46ac5ca28f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8bbe044a796b8869",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0b18d29bf213bc42",
+    "type": "split",
+    "children": [
+      {
+        "id": "7fb77486c7a6bd5c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2d779d037c5a130",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "4ccbf5084bc0e117",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "—",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "64f957223494ab42",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9028500bc724a47a",
+    "type": "split",
+    "children": [
+      {
+        "id": "870ab0851030701d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3983ba6cf434fd78",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/04_rescate_y_migracion.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de 04_rescate_y_migracion"
+            }
+          },
+          {
+            "id": "af6301db78beeee2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/04_rescate_y_migracion.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de 04_rescate_y_migracion"
+            }
+          },
+          {
+            "id": "d771f8ad28907928",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a0d0876a213855d2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "af7fb53c8fea8ed6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/04_rescate_y_migracion.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de 04_rescate_y_migracion"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "f2d779d037c5a130",
+  "lastOpenFiles": [
+    "docs/Sin nombre",
+    "Teatro.md",
+    "Punto1.md",
+    "cv_cebrian_iriarte_computacion.md",
+    "esquema_base_de_datos.md",
+    "Entrevista_copias_digitales.md",
+    "Informe.md",
+    "Guia_Normalizacion_BD.md",
+    "Punto1_Tecnicas_Mejora_Desempeno_80386_80486.md",
+    "Sin título 2.md",
+    "Tabla Proyecto final.md",
+    "Sin título 3.md",
+    "Sin título 4.md",
+    "conversion.md",
+    "PlanInforme.md",
+    "proyecto-3-pareja (1)(1).md",
+    "proyecto-2-pareja-methub (1).md",
+    "guia_laboratorio_8_crypto.md",
+    "# Actividad \"El Consultor de Datos Del Caos al Orden\".md",
+    "documentacion_proyecto_homelab.md",
+    "Gerencia.md",
+    "MIDI.md",
+    "Sin título.canvas",
+    "Write-UP_Laboratorio_de_Pentesting 1.md",
+    "Write-UP_Laboratorio_de_Pentesting.md",
+    "proyecto-3-pareja (1)(1) 2.md",
+    "proyecto-3-pareja (1)(1) 1.md",
+    "Sin nombre"
+  ]
+}
